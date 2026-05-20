@@ -8,146 +8,158 @@ export const Route = createFileRoute("/")({
 
 function IndexPage() {
   return (
-    <>
-      {/* HERO */}
-      <section className="blueprint-grid">
-        <div className="max-w-7xl mx-auto px-6 pt-20 pb-24">
-          <div className="flex items-center gap-3 mb-10">
-            <span className="size-2 rounded-full bg-[color:var(--oxide)] animate-pulse" />
-            <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-muted-foreground">
-              Available · Internship cycle 2026
+    <div className="w-full bg-[color:var(--ink)] text-[color:var(--bone)] px-4 md:px-8 lg:px-12 py-8">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-4">
+
+        {/* HERO TILE */}
+        <div className="md:col-span-8 bg-[color:var(--concrete)] p-8 md:p-12 flex flex-col justify-between border border-[color:var(--oxide)]/30 min-h-[440px] relative overflow-hidden">
+          <div className="absolute top-0 right-0 p-4">
+            <div className="flex items-center gap-2 px-3 py-1 bg-[color:var(--oxide)] rounded-full">
+              <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse" />
+              <span className="text-[10px] uppercase tracking-[0.2em] font-bold text-[color:var(--bone)]">
+                Available 2026
+              </span>
+            </div>
+          </div>
+          <div className="space-y-4">
+            <span className="text-[color:var(--oxide)] text-sm uppercase tracking-widest font-bold">
+              Portfolio // 024
             </span>
+            <h1
+              className="font-serif italic text-[color:var(--bone)] text-5xl md:text-7xl leading-[0.95] tracking-tight"
+            >
+              Structural integrity
+              <br />
+              meets architectural{" "}
+              <span className="text-[color:var(--oxide)]">finesse.</span>
+            </h1>
           </div>
-
-          <h1 className="font-serif text-5xl sm:text-7xl lg:text-[8.5rem] leading-[0.92] tracking-tight text-balance max-w-[16ch]">
-            Structural integrity
-            <br />
-            meets architectural{" "}
-            <span className="italic text-[color:var(--oxide)]">finesse</span>.
-          </h1>
-
-          <div className="mt-16 grid grid-cols-12 gap-6">
-            <div className="col-span-12 lg:col-span-7">
-              <div className="relative w-full aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] overflow-hidden rounded-md outline outline-1 -outline-offset-1 outline-black/5 bg-[color:var(--concrete)]">
-                <img
-                  src={heroBridge}
-                  alt="Concrete bridge pier under construction"
-                  width={1280}
-                  height={1600}
-                  className="absolute inset-0 size-full object-cover"
-                />
-                <span className="absolute bottom-4 left-4 font-mono text-[10px] uppercase tracking-[0.2em] text-[color:var(--bone)]/80 mix-blend-difference">
-                  Plate 01 — Bridge pier study
-                </span>
-              </div>
-            </div>
-
-            <div className="col-span-12 lg:col-span-5 flex flex-col justify-end pb-4">
-              <p className="text-lg leading-relaxed text-pretty max-w-[40ch] mb-10">
-                I'm <strong className="font-semibold">Anshunathy</strong>, a third-year
-                B.Tech Civil Engineering student at Christ College of Engineering, Irinjalakuda.
-                I work at the intersection of structure, sustainability and the slow
-                craft of building things that last.
-              </p>
-              <dl className="grid grid-cols-2 gap-x-8 gap-y-6 mb-10 text-sm">
-                <div>
-                  <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-1">CGPA</dt>
-                  <dd className="font-serif text-3xl">9.12<span className="text-muted-foreground text-lg">/10</span></dd>
-                </div>
-                <div>
-                  <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-1">Based in</dt>
-                  <dd className="font-serif text-3xl">Thrissur</dd>
-                </div>
-              </dl>
-              <div className="flex flex-wrap gap-3">
-                <Link
-                  to="/work"
-                  className="inline-flex items-center gap-2 py-2.5 pl-4 pr-3 bg-[color:var(--ink)] text-[color:var(--bone)] rounded-sm text-sm font-medium transition-transform active:scale-[0.98] hover:bg-[color:var(--ink)]/90"
-                >
-                  View selected work
-                  <svg className="size-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
-                  </svg>
-                </Link>
-                <Link
-                  to="/contact"
-                  className="inline-flex items-center py-2.5 px-4 rounded-sm text-sm font-medium ring-1 ring-border hover:bg-secondary transition-colors"
-                >
-                  Get in touch
-                </Link>
-              </div>
-            </div>
+          <div className="max-w-md mt-8">
+            <p className="text-[color:var(--bone)]/70 text-sm leading-relaxed">
+              I'm <span className="text-[color:var(--bone)] font-bold">Anshunathy</span>, a
+              third-year B.Tech student at Christ College of Engineering. Architecting the
+              intersection of structure and sustainability.
+            </p>
           </div>
         </div>
-      </section>
 
-      {/* PRACTICE STRIP */}
-      <section className="border-y border-border bg-secondary/40">
-        <div className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-3 gap-12">
-          {[
-            { k: "01", h: "Structural Design", b: "Reinforced concrete, steel framing and analysis with STAAD Pro." },
-            { k: "02", h: "Sustainable Construction", b: "Reframing demolition waste as a resource for circular building." },
-            { k: "03", h: "Site Practice", b: "Field study at PWD bridge projects across Thrissur district." },
-          ].map((c) => (
-            <div key={c.k} className="border-l border-border pl-6">
-              <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-[color:var(--oxide)] mb-4">
-                {c.k} / Discipline
-              </div>
-              <h3 className="font-serif text-3xl mb-3">{c.h}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed max-w-[36ch]">{c.b}</p>
+        {/* STAT TILES */}
+        <div className="md:col-span-4 grid grid-rows-2 gap-4">
+          <div className="bg-[color:var(--bone)] p-8 border border-white/10 flex flex-col justify-center">
+            <span className="text-[color:var(--ink)]/50 text-[10px] uppercase tracking-widest block mb-2 font-bold">
+              Academic Standing
+            </span>
+            <div className="flex items-baseline gap-2">
+              <span className="font-serif italic text-[color:var(--ink)] text-6xl font-light">9.12</span>
+              <span className="text-[color:var(--ink)]/40 text-xl font-medium">/10</span>
             </div>
-          ))}
+            <span className="text-[color:var(--ink)]/60 text-xs mt-1">Cumulative Grade Point Avg.</span>
+          </div>
+          <div className="bg-[color:var(--oxide)] p-8 flex flex-col justify-center text-[color:var(--bone)]">
+            <span className="text-[color:var(--bone)]/60 text-[10px] uppercase tracking-widest block mb-2 font-bold">
+              Based In
+            </span>
+            <h3 className="font-serif italic text-4xl leading-none">Thrissur, Kerala</h3>
+            <div className="mt-4 h-px w-12 bg-white/30" />
+          </div>
         </div>
-      </section>
 
-      {/* FEATURED WORK PREVIEW */}
-      <section className="max-w-7xl mx-auto px-6 py-28">
-        <div className="flex items-end justify-between mb-12 pb-6 border-b border-border">
-          <h2 className="font-serif text-4xl sm:text-5xl">Selected field work</h2>
-          <Link to="/work" className="font-mono text-[10px] uppercase tracking-[0.25em] hover:text-[color:var(--oxide)] transition-colors">
-            All work →
+        {/* DISCIPLINE TILES */}
+        <div className="md:col-span-3 bg-[color:var(--ink)] border border-[color:var(--oxide)]/30 p-6 hover:bg-[color:var(--concrete)] transition-colors">
+          <span className="text-[color:var(--oxide)] text-[10px] font-bold tracking-widest">01 // DISCIPLINE</span>
+          <h4 className="font-serif italic text-[color:var(--bone)] text-2xl mt-4 mb-3">Structural Design</h4>
+          <p className="text-[color:var(--bone)]/60 text-xs leading-relaxed">
+            Reinforced concrete and steel framing analysis using STAAD Pro industrial standards.
+          </p>
+        </div>
+
+        <div className="md:col-span-3 bg-[color:var(--ink)] border border-[color:var(--oxide)]/30 p-6 hover:bg-[color:var(--concrete)] transition-colors">
+          <span className="text-[color:var(--oxide)] text-[10px] font-bold tracking-widest">02 // DISCIPLINE</span>
+          <h4 className="font-serif italic text-[color:var(--bone)] text-2xl mt-4 mb-3">Sustainable Const.</h4>
+          <p className="text-[color:var(--bone)]/60 text-xs leading-relaxed">
+            Reframing demolition waste as high-value resources for circular building cycles.
+          </p>
+        </div>
+
+        <div className="md:col-span-6 bg-[color:var(--bone)] p-6 flex items-center justify-between overflow-hidden relative group">
+          <div className="relative z-10">
+            <span className="text-[color:var(--ink)]/50 text-[10px] font-bold tracking-widest">03 // DISCIPLINE</span>
+            <h4 className="font-serif italic text-[color:var(--ink)] text-2xl mt-4 leading-tight">
+              Site Practice &amp; Field Study
+            </h4>
+            <p className="text-[color:var(--ink)]/70 text-xs mt-2 max-w-[40ch]">
+              Hands-on analysis of major PWD bridge projects across the district.
+            </p>
+          </div>
+          <div className="opacity-10 group-hover:scale-110 transition-transform">
+            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#0f1b3d" strokeWidth="0.5" aria-hidden>
+              <path d="M3 21h18M3 10h18M5 10v11M9 10v11M13 10v11M17 10v11M3 10l9-7 9 7" />
+            </svg>
+          </div>
+        </div>
+
+        {/* FEATURED WORK */}
+        <article className="md:col-span-7 bg-[color:var(--concrete)] p-8 relative">
+          <div className="flex justify-between items-start mb-8">
+            <div>
+              <span className="text-[color:var(--oxide)] text-[10px] font-bold tracking-widest block mb-2 uppercase">
+                Selected Field Work
+              </span>
+              <h3 className="font-serif italic text-[color:var(--bone)] text-3xl">PWD Bridges Section</h3>
+            </div>
+            <span className="text-[color:var(--bone)]/30 text-[10px] font-mono tracking-tighter">JUN 2025</span>
+          </div>
+          <div className="aspect-video w-full relative border border-white/5 overflow-hidden">
+            <img src={heroBridge} alt="Bridge pier study" loading="lazy" className="absolute inset-0 size-full object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[color:var(--ink)]/60 to-transparent" />
+          </div>
+          <p className="mt-4 text-[color:var(--bone)]/70 text-xs">
+            Field internship focusing on Chirakkal, Puthur &amp; Kolangatukara bridge sections.
+          </p>
+        </article>
+
+        <article className="md:col-span-5 bg-[color:var(--ink)] border border-[color:var(--oxide)]/30 p-8 flex flex-col justify-between">
+          <div>
+            <div className="flex gap-2 mb-6">
+              <span className="text-[9px] border border-[color:var(--oxide)] text-[color:var(--oxide)] px-2 py-0.5 rounded-full uppercase tracking-widest">Research</span>
+              <span className="text-[9px] border border-[color:var(--oxide)] text-[color:var(--oxide)] px-2 py-0.5 rounded-full uppercase tracking-widest">Concept</span>
+            </div>
+            <h3 className="font-serif italic text-[color:var(--bone)] text-3xl leading-tight">
+              Rethinking
+              <br />
+              Demolition
+            </h3>
+            <p className="text-[color:var(--bone)]/60 text-sm mt-4 leading-relaxed">
+              Selected for the City Finale of the Bharat Nav-Nirman challenge for resource
+              recovery innovations.
+            </p>
+          </div>
+          <Link
+            to="/work"
+            className="mt-8 w-full py-4 bg-[color:var(--oxide)] text-[color:var(--bone)] text-[10px] font-bold uppercase tracking-widest hover:bg-[color:var(--bone)] hover:text-[color:var(--ink)] transition-all text-center"
+          >
+            View Case Study
           </Link>
+        </article>
+
+        {/* WIDE IMAGE BAND */}
+        <div className="md:col-span-12 bg-[color:var(--concrete)] border border-[color:var(--oxide)]/30 overflow-hidden relative aspect-[16/6]">
+          <img src={bridgeWide} alt="Highway bridge over a river" loading="lazy" className="absolute inset-0 size-full object-cover opacity-80" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[color:var(--ink)]/80 via-transparent to-[color:var(--ink)]/40" />
+          <div className="absolute inset-0 p-8 md:p-12 flex flex-col justify-between">
+            <span className="text-[color:var(--oxide)] text-[10px] font-bold tracking-widest uppercase">Plate 02 — Span Study</span>
+            <div className="flex items-end justify-between">
+              <h3 className="font-serif italic text-[color:var(--bone)] text-3xl md:text-5xl max-w-[20ch] leading-[1]">
+                The slow craft of building things that last.
+              </h3>
+              <Link to="/about" className="text-[10px] uppercase tracking-widest text-[color:var(--bone)] border-b border-[color:var(--bone)]/40 hover:border-[color:var(--oxide)] hover:text-[color:var(--oxide)] transition-colors">
+                About Anshunathy →
+              </Link>
+            </div>
+          </div>
         </div>
 
-        <div className="grid grid-cols-12 gap-8">
-          <article className="col-span-12 md:col-span-8 group">
-            <div className="overflow-hidden rounded-md">
-              <img
-                src={bridgeWide}
-                alt="Concrete highway bridge over a river"
-                loading="lazy"
-                width={1600}
-                height={1000}
-                className="w-full aspect-[16/10] object-cover transition-transform duration-700 group-hover:scale-[1.02]"
-              />
-            </div>
-            <div className="mt-6 flex justify-between items-start">
-              <div>
-                <h3 className="font-serif text-2xl">PWD Bridges Section — Thrissur</h3>
-                <p className="text-sm text-muted-foreground mt-1">
-                  Field internship · Chirakkal, Puthur & Kolangatukara bridges
-                </p>
-              </div>
-              <span className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground">Jun 2025</span>
-            </div>
-          </article>
-
-          <article className="col-span-12 md:col-span-4 group flex flex-col">
-            <div className="rounded-md bg-[color:var(--ink)] text-[color:var(--bone)] p-8 flex-1 flex flex-col justify-between min-h-[24rem]">
-              <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-[color:var(--oxide)]">Research · Concept</span>
-              <div>
-                <h3 className="font-serif text-3xl leading-tight italic">
-                  Rethinking Demolition
-                </h3>
-                <p className="text-sm text-[color:var(--bone)]/70 mt-4 leading-relaxed">
-                  From waste generation to resource recovery — selected for the
-                  City Finale of the Bharat Nav-Nirman challenge.
-                </p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-    </>
+      </div>
+    </div>
   );
 }
