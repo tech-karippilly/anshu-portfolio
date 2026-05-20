@@ -113,7 +113,7 @@ function AboutPage() {
       </section>
 
       {/* EDUCATION */}
-      <section className="bg-[color:var(--concrete)] text-[color:var(--bone)] border-y border-[color:var(--oxide)]/30">
+      <section className="bg-[color:var(--ink)] text-[color:var(--bone)]">
         <div className="max-w-7xl mx-auto px-6 py-24">
           <h2 className="font-mono text-[10px] uppercase tracking-[0.3em] text-[color:var(--oxide)] mb-12">
             Education
