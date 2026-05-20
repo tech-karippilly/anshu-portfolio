@@ -24,7 +24,7 @@ export function SiteFooter() {
               <Link to="/contact" className="hover:text-[color:var(--ink)]">Contact</Link>
             </div>
             <div className="flex flex-col gap-4">
-              <a href="https://www.linkedin.com/in/anshunathy-s-kallingal-" target="_blank" rel="noopener noreferrer" className="hover:text-[color:var(--ink)]">LinkedIn ↗</a>
+              <a href="https://www.linkedin.com/in/anshunathy-s-kallingal" target="_blank" rel="noopener noreferrer" className="hover:text-[color:var(--ink)]">LinkedIn ↗</a>
             </div>
           </div>
           <div className="mt-16 pt-6 border-t border-[color:var(--concrete)]">

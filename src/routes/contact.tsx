@@ -28,7 +28,7 @@ function ContactPage() {
             {[
               { label: "Email", value: "skallingalanshu05@gmail.com", href: "mailto:skallingalanshu05@gmail.com" },
               { label: "Phone", value: "+91 79072 13871", href: "tel:+917907213871" },
-              { label: "LinkedIn", value: "anshunathy-s-kallingal", href: "https://www.linkedin.com/in/anshunathy-s-kallingal-" },
+              { label: "LinkedIn", value: "anshunathy-s-kallingal", href: "https://www.linkedin.com/in/anshunathy-s-kallingal" },
             ].map((c) => (
               <a
                 key={c.label}
